@@ -1,0 +1,85 @@
+[11-Mar-2026 09:44:39 America/Mexico_City] Error de conexión: SQLSTATE[28000] [1045] Access denied for user 'root'@'localhost' (using password: YES)
+[11-Mar-2026 09:54:58 America/Mexico_City] Error de conexión: SQLSTATE[28000] [1045] Access denied for user 'root'@'localhost' (using password: YES)
+[11-Mar-2026 09:56:44 America/Mexico_City] Error de conexión: SQLSTATE[28000] [1045] Access denied for user 'root'@'localhost' (using password: YES)
+[11-Mar-2026 09:58:42 America/Mexico_City] Error de conexión: SQLSTATE[28000] [1045] Access denied for user 'root'@'localhost' (using password: YES)
+[11-Mar-2026 09:58:48 America/Mexico_City] Error de conexión: SQLSTATE[28000] [1045] Access denied for user 'root'@'localhost' (using password: YES)
+[11-Mar-2026 09:58:50 America/Mexico_City] Error de conexión: SQLSTATE[28000] [1045] Access denied for user 'root'@'localhost' (using password: YES)
+[11-Mar-2026 10:00:31 America/Mexico_City] Error de conexión: SQLSTATE[28000] [1045] Access denied for user 'root'@'localhost' (using password: YES)
+[11-Mar-2026 10:00:34 America/Mexico_City] Error de conexión: SQLSTATE[28000] [1045] Access denied for user 'root'@'localhost' (using password: YES)
+[11-Mar-2026 10:02:56 America/Mexico_City] Error de conexión: SQLSTATE[28000] [1045] Access denied for user 'root'@'localhost' (using password: YES)
+[11-Mar-2026 10:03:14 America/Mexico_City] Error de conexión: SQLSTATE[28000] [1045] Access denied for user 'root'@'localhost' (using password: YES)
+[11-Mar-2026 10:03:17 America/Mexico_City] Error de conexión: SQLSTATE[28000] [1045] Access denied for user 'root'@'localhost' (using password: YES)
+[11-Mar-2026 10:03:17 America/Mexico_City] Error de conexión: SQLSTATE[28000] [1045] Access denied for user 'root'@'localhost' (using password: YES)
+[11-Mar-2026 10:03:18 America/Mexico_City] Error de conexión: SQLSTATE[28000] [1045] Access denied for user 'root'@'localhost' (using password: YES)
+[11-Mar-2026 10:03:19 America/Mexico_City] Error de conexión: SQLSTATE[28000] [1045] Access denied for user 'root'@'localhost' (using password: YES)
+[11-Mar-2026 10:03:20 America/Mexico_City] Error de conexión: SQLSTATE[28000] [1045] Access denied for user 'root'@'localhost' (using password: YES)
+[11-Mar-2026 10:07:24 America/Mexico_City] Error de conexión a BD: SQLSTATE[28000] [1045] Access denied for user 'concept_user'@'localhost' (using password: YES)
+[11-Mar-2026 10:22:45 America/Mexico_City] ❌ Error de conexión a BD: SQLSTATE[28000] [1045] Access denied for user 'concept_sistema_user'@'localhost' (using password: YES)
+[11-Mar-2026 10:22:45 America/Mexico_City]    Host: localhost, DB: concept_sistema_pedidos, User: concept_sistema_user
+[11-Mar-2026 10:23:20 America/Mexico_City] ❌ Error de conexión a BD: SQLSTATE[28000] [1045] Access denied for user 'concept_sistema_user'@'localhost' (using password: YES)
+[11-Mar-2026 10:23:20 America/Mexico_City]    Host: localhost, DB: concept_sistema_pedidos, User: concept_sistema_user
+[11-Mar-2026 10:23:21 America/Mexico_City] ❌ Error de conexión a BD: SQLSTATE[28000] [1045] Access denied for user 'concept_sistema_user'@'localhost' (using password: YES)
+[11-Mar-2026 10:23:21 America/Mexico_City]    Host: localhost, DB: concept_sistema_pedidos, User: concept_sistema_user
+[11-Mar-2026 10:23:21 America/Mexico_City] ❌ Error de conexión a BD: SQLSTATE[28000] [1045] Access denied for user 'concept_sistema_user'@'localhost' (using password: YES)
+[11-Mar-2026 10:23:21 America/Mexico_City]    Host: localhost, DB: concept_sistema_pedidos, User: concept_sistema_user
+[11-Mar-2026 10:23:21 America/Mexico_City] ❌ Error de conexión a BD: SQLSTATE[28000] [1045] Access denied for user 'concept_sistema_user'@'localhost' (using password: YES)
+[11-Mar-2026 10:23:21 America/Mexico_City]    Host: localhost, DB: concept_sistema_pedidos, User: concept_sistema_user
+[11-Mar-2026 10:23:21 America/Mexico_City] ❌ Error de conexión a BD: SQLSTATE[28000] [1045] Access denied for user 'concept_sistema_user'@'localhost' (using password: YES)
+[11-Mar-2026 10:23:21 America/Mexico_City]    Host: localhost, DB: concept_sistema_pedidos, User: concept_sistema_user
+[11-Mar-2026 10:23:21 America/Mexico_City] ❌ Error de conexión a BD: SQLSTATE[28000] [1045] Access denied for user 'concept_sistema_user'@'localhost' (using password: YES)
+[11-Mar-2026 10:23:21 America/Mexico_City]    Host: localhost, DB: concept_sistema_pedidos, User: concept_sistema_user
+[11-Mar-2026 10:23:21 America/Mexico_City] ❌ Error de conexión a BD: SQLSTATE[28000] [1045] Access denied for user 'concept_sistema_user'@'localhost' (using password: YES)
+[11-Mar-2026 10:23:21 America/Mexico_City]    Host: localhost, DB: concept_sistema_pedidos, User: concept_sistema_user
+[11-Mar-2026 10:23:22 America/Mexico_City] ❌ Error de conexión a BD: SQLSTATE[28000] [1045] Access denied for user 'concept_sistema_user'@'localhost' (using password: YES)
+[11-Mar-2026 10:23:22 America/Mexico_City]    Host: localhost, DB: concept_sistema_pedidos, User: concept_sistema_user
+[11-Mar-2026 10:23:22 America/Mexico_City] ❌ Error de conexión a BD: SQLSTATE[28000] [1045] Access denied for user 'concept_sistema_user'@'localhost' (using password: YES)
+[11-Mar-2026 10:23:22 America/Mexico_City]    Host: localhost, DB: concept_sistema_pedidos, User: concept_sistema_user
+[11-Mar-2026 10:23:22 America/Mexico_City] ❌ Error de conexión a BD: SQLSTATE[28000] [1045] Access denied for user 'concept_sistema_user'@'localhost' (using password: YES)
+[11-Mar-2026 10:23:22 America/Mexico_City]    Host: localhost, DB: concept_sistema_pedidos, User: concept_sistema_user
+[11-Mar-2026 10:23:22 America/Mexico_City] ❌ Error de conexión a BD: SQLSTATE[28000] [1045] Access denied for user 'concept_sistema_user'@'localhost' (using password: YES)
+[11-Mar-2026 10:23:22 America/Mexico_City]    Host: localhost, DB: concept_sistema_pedidos, User: concept_sistema_user
+[11-Mar-2026 10:23:22 America/Mexico_City] ❌ Error de conexión a BD: SQLSTATE[28000] [1045] Access denied for user 'concept_sistema_user'@'localhost' (using password: YES)
+[11-Mar-2026 10:23:22 America/Mexico_City]    Host: localhost, DB: concept_sistema_pedidos, User: concept_sistema_user
+[11-Mar-2026 10:23:22 America/Mexico_City] ❌ Error de conexión a BD: SQLSTATE[28000] [1045] Access denied for user 'concept_sistema_user'@'localhost' (using password: YES)
+[11-Mar-2026 10:23:22 America/Mexico_City]    Host: localhost, DB: concept_sistema_pedidos, User: concept_sistema_user
+[11-Mar-2026 10:23:23 America/Mexico_City] ❌ Error de conexión a BD: SQLSTATE[28000] [1045] Access denied for user 'concept_sistema_user'@'localhost' (using password: YES)
+[11-Mar-2026 10:23:23 America/Mexico_City]    Host: localhost, DB: concept_sistema_pedidos, User: concept_sistema_user
+[11-Mar-2026 10:23:23 America/Mexico_City] ❌ Error de conexión a BD: SQLSTATE[28000] [1045] Access denied for user 'concept_sistema_user'@'localhost' (using password: YES)
+[11-Mar-2026 10:23:23 America/Mexico_City]    Host: localhost, DB: concept_sistema_pedidos, User: concept_sistema_user
+[11-Mar-2026 10:23:23 America/Mexico_City] ❌ Error de conexión a BD: SQLSTATE[28000] [1045] Access denied for user 'concept_sistema_user'@'localhost' (using password: YES)
+[11-Mar-2026 10:23:23 America/Mexico_City]    Host: localhost, DB: concept_sistema_pedidos, User: concept_sistema_user
+[11-Mar-2026 10:23:24 America/Mexico_City] ❌ Error de conexión a BD: SQLSTATE[28000] [1045] Access denied for user 'concept_sistema_user'@'localhost' (using password: YES)
+[11-Mar-2026 10:23:24 America/Mexico_City]    Host: localhost, DB: concept_sistema_pedidos, User: concept_sistema_user
+[11-Mar-2026 10:23:26 America/Mexico_City] ❌ Error de conexión a BD: SQLSTATE[28000] [1045] Access denied for user 'concept_sistema_user'@'localhost' (using password: YES)
+[11-Mar-2026 10:23:26 America/Mexico_City]    Host: localhost, DB: concept_sistema_pedidos, User: concept_sistema_user
+[11-Mar-2026 10:27:28 America/Mexico_City] ❌ Error de conexión a BD: SQLSTATE[28000] [1045] Access denied for user 'concept_sistema_user'@'localhost' (using password: YES)
+[11-Mar-2026 10:27:28 America/Mexico_City]    Host: localhost, DB: concept_sistema_pedidos, User: concept_sistema_user
+[11-Mar-2026 10:27:30 America/Mexico_City] ❌ Error de conexión a BD: SQLSTATE[28000] [1045] Access denied for user 'concept_sistema_user'@'localhost' (using password: YES)
+[11-Mar-2026 10:27:30 America/Mexico_City]    Host: localhost, DB: concept_sistema_pedidos, User: concept_sistema_user
+[11-Mar-2026 10:27:40 America/Mexico_City] ❌ Error de conexión a BD: SQLSTATE[28000] [1045] Access denied for user 'concept_sistema_user'@'localhost' (using password: YES)
+[11-Mar-2026 10:27:40 America/Mexico_City]    Host: localhost, DB: concept_sistema_pedidos, User: concept_sistema_user
+[11-Mar-2026 10:27:41 America/Mexico_City] ❌ Error de conexión a BD: SQLSTATE[28000] [1045] Access denied for user 'concept_sistema_user'@'localhost' (using password: YES)
+[11-Mar-2026 10:27:41 America/Mexico_City]    Host: localhost, DB: concept_sistema_pedidos, User: concept_sistema_user
+[11-Mar-2026 10:30:25 America/Mexico_City] Error en login: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'concept_sistema_pedidos.usuarios' doesn't exist
+[11-Mar-2026 10:30:27 America/Mexico_City] Error en login: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'concept_sistema_pedidos.usuarios' doesn't exist
+[11-Mar-2026 10:30:28 America/Mexico_City] Error en login: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'concept_sistema_pedidos.usuarios' doesn't exist
+[11-Mar-2026 10:30:29 America/Mexico_City] Error en login: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'concept_sistema_pedidos.usuarios' doesn't exist
+[11-Mar-2026 10:30:29 America/Mexico_City] Error en login: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'concept_sistema_pedidos.usuarios' doesn't exist
+[11-Mar-2026 10:37:20 America/Mexico_City] 🔓 Cerrando sesión para: admin
+[11-Mar-2026 10:38:29 America/Mexico_City] 🔓 Cerrando sesión para: usuario1
+[11-Mar-2026 10:39:06 America/Mexico_City] 🔓 Cerrando sesión para: admin
+[11-Mar-2026 10:39:15 America/Mexico_City] 🔓 Cerrando sesión para: alex
+[11-Mar-2026 11:09:34 America/Mexico_City] 🔓 Cerrando sesión para: admin
+[11-Mar-2026 11:13:12 America/Mexico_City] 🔓 Cerrando sesión para: admin
+[11-Mar-2026 12:02:19 America/Mexico_City] 🔓 Cerrando sesión para: admin
+[11-Mar-2026 12:08:42 America/Mexico_City] 🔓 Cerrando sesión para: admin
+[11-Mar-2026 12:09:40 America/Mexico_City] 🔓 Cerrando sesión para: admin
+[11-Mar-2026 13:48:48 America/Mexico_City] 🔓 Cerrando sesión para: admin
+[11-Mar-2026 13:55:40 America/Mexico_City] 🔓 Cerrando sesión para: admin
+[11-Mar-2026 13:56:49 America/Mexico_City] 🔓 Cerrando sesión para: disenador1
+[11-Mar-2026 13:59:08 America/Mexico_City] 🔓 Cerrando sesión para: usuario1
+[11-Mar-2026 14:00:33 America/Mexico_City] 🔓 Cerrando sesión para: admin
+[11-Mar-2026 14:29:42 America/Mexico_City] 🔓 Cerrando sesión para: admin
+[11-Mar-2026 14:29:55 America/Mexico_City] 🔓 Cerrando sesión para: usuario1
+[11-Mar-2026 15:21:41 America/Mexico_City] 🔓 Cerrando sesión para: admin
+[11-Mar-2026 15:30:31 America/Mexico_City] 🔓 Cerrando sesión para: admin
